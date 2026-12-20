@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Edo. Araya — Mis Redes Sociales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        body[data-theme="dark"] { background: radial-gradient(circle at top right, #1e1b4b 0%, #09090b 45%, #020617 100%); color: #f8fafc; }
+        body[data-theme="light"] { background: radial-gradient(circle at top right, #e0e7ff 0%, #f8fafc 48%, #f1f5f9 100%); color: #0f172a; }
+        body[data-theme="neon"] { background: radial-gradient(circle at top left, #3b0764 0%, #09090b 45%, #082f49 100%); color: #f8fafc; }
+        body[data-theme="ocean"] { background: radial-gradient(circle at top center, #0e7490 0%, #0f172a 55%, #020617 100%); color: #f0f9ff; }
+        .social-card { transition: transform 0.25s ease; }
+        .social-card:hover { transform: translateY(-4px); }
+        body[data-theme="dark"] .surface-card { background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(148, 163, 184, 0.16); backdrop-filter: blur(14px); }
+        body[data-theme="light"] .surface-card { background: rgba(255, 255, 255, 0.88); border: 1px solid rgba(15, 23, 42, 0.08); box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.12); }
+        body[data-theme="neon"] .surface-card { background: rgba(17, 12, 34, 0.78); border: 1px solid rgba(217, 70, 239, 0.28); }
+        body[data-theme="ocean"] .surface-card { background: rgba(12, 35, 58, 0.72); border: 1px solid rgba(56, 189, 248, 0.22); }
+        body[data-theme="light"] .muted-text { color: #475569; }
+        body:not([data-theme="light"]) .muted-text { color: #94a3b8; }
+    </style>
+</head>
+<body data-theme="dark" class="min-h-screen flex flex-col antialiased">
+<main class="flex-1 w-full max-w-4xl mx-auto px-4 sm:px-6 py-10">
+    <section class="flex flex-col items-center text-center mb-10">
+        <div class="relative mb-5">
+            <div class="absolute -inset-1 rounded-full bg-gradient-to-tr from-indigo-500 via-fuchsia-500 to-cyan-400 opacity-75 blur-sm"></div>
+            <div class="relative w-32 h-32 rounded-full overflow-hidden ring-2 ring-white/20 shadow-2xl flex items-center justify-center bg-[#222222]">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wgARCAEHANYDASIAAhEBAxEB/8QAGgABAAMBAQEAAAAAAAAAAAAAAAMEBQYCAf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhADEAAAAsgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEnrQkMUBs5R7g6PnAAAAAAAAAADcis0zLB0OTr0DS53fySmTkD15AAAAAAAAOhzNPBPUd+Au2MrYI4vF45zbxB9+AAAAAAAAB0XO9Dz5pfPozbtEdNRzoDRzpoQAAAAAAAADdx9GoT+6N4ygAAAAAAAAAAAXps/bMm/F9MsAAAAAAAAAAADoudGnDSE8GplgAAAAAAAAAAAAGnmyWSiAAAAAAAAAAAABcpgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/9oADAMBAAIAAwAAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAiAAAAAAAAAADACCQQgAAAAAAABgywBCAAAAAAAAADgAiAAAAAAAAAAwAAAAAAAAAAAAADgAAAAAAAAAAAAQQAAAAAAAAAAAAACwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//aAAwDAQACAAMAAAAQ88888888888888888888888888888888888888888888888888888888888888888888888888A8wc8888888888o8kI8888888888MkcUsc88888888os8c8888888888cA8888888888880c8888888888884o08888888888888k888888888888888888888888888888888888888888888888888888888888888//xAAUEQEAAAAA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" alt="Luis Edo. Araya" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">Luis Edo. Araya</h1>
+        <p class="muted-text text-sm sm:text-base max-w-xl leading-relaxed">Creador de contenido digital: cocina, ilustración en dibujo digital, lectura de libros y tecnología. Explora todos mis perfiles oficiales.</p>
+    </section>
+    <section class="flex flex-col gap-3.5 max-w-2xl mx-auto">
+        
+                <article class="social-card surface-card hover:border-cyan-400/60  relative overflow-hidden rounded-3xl p-6 flex flex-col justify-between gap-5">
+                    <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-cyan-500/20 via-blue-500/10 to-transparent opacity-80"></div>
+                    <div class="relative">
+                        <div class="flex items-start justify-between gap-3 mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-black/20 flex items-center justify-center ring-1 ring-white/10 shadow-md">
+                                <svg class="w-7 h-7 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="ig-grad-1-exp-0" cx="19.38" cy="42.035" r="44.899" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#fd5"/>
+                            <stop offset="0.328" stop-color="#ff543f"/>
+                            <stop offset="0.348" stop-color="#fc5245"/>
+                            <stop offset="0.504" stop-color="#e64771"/>
+                            <stop offset="0.643" stop-color="#d53e91"/>
+                            <stop offset="0.761" stop-color="#cc39a4"/>
+                            <stop offset="0.841" stop-color="#c837ab"/>
+                        </radialGradient>
+                        <radialGradient id="ig-grad-2-exp-0" cx="11.786" cy="5.54" r="29.813" gradientTransform="matrix(1 0 0 .6663 0 1.849)" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#4168c9"/>
+                            <stop offset="0.999" stop-color="#4168c9" stop-opacity="0"/>
+                        </radialGradient>
+                    </defs>
+                    <rect x="4" y="4" width="40" height="40" rx="11" fill="url(#ig-grad-1-exp-0)"/>
+                    <rect x="4" y="4" width="40" height="40" rx="11" fill="url(#ig-grad-2-exp-0)"/>
+                    <rect x="12.5" y="12.5" width="23" height="23" rx="6.5" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="24" cy="24" r="5.5" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="31.2" cy="16.8" r="1.7" fill="#ffffff"/>
+                </svg>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gradient-to-r from-amber-500/20 via-pink-500/20 to-purple-500/20 text-pink-300 border border-pink-500/30">Instagram</span>
+                        </div>
+                        <h2 class="text-lg sm:text-xl font-bold tracking-tight mb-0.5">Cocina &amp; Recetas</h2>
+                        <p class="text-sm font-semibold text-cyan-400 mb-2.5">@educookandbeer</p>
+                        <p class="muted-text text-sm leading-relaxed">Creación de contenido de cocina, recetas prácticas y preparaciones paso a paso.</p>
+                    </div>
+                    <div class="relative pt-2">
+                        <a href="https://instagram.com/educookandbeer" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-cyan-500/25 w-full py-2.5 px-4 rounded-xl text-sm font-bold shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Abrir perfil</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="social-card surface-card hover:border-cyan-400/60  relative overflow-hidden rounded-3xl p-6 flex flex-col justify-between gap-5">
+                    <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-cyan-500/20 via-blue-500/10 to-transparent opacity-80"></div>
+                    <div class="relative">
+                        <div class="flex items-start justify-between gap-3 mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-black/20 flex items-center justify-center ring-1 ring-white/10 shadow-md">
+                                <svg class="w-7 h-7 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="ig-grad-1-exp-1" cx="19.38" cy="42.035" r="44.899" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#fd5"/>
+                            <stop offset="0.328" stop-color="#ff543f"/>
+                            <stop offset="0.348" stop-color="#fc5245"/>
+                            <stop offset="0.504" stop-color="#e64771"/>
+                            <stop offset="0.643" stop-color="#d53e91"/>
+                            <stop offset="0.761" stop-color="#cc39a4"/>
+                            <stop offset="0.841" stop-color="#c837ab"/>
+                        </radialGradient>
+                        <radialGradient id="ig-grad-2-exp-1" cx="11.786" cy="5.54" r="29.813" gradientTransform="matrix(1 0 0 .6663 0 1.849)" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#4168c9"/>
+                            <stop offset="0.999" stop-color="#4168c9" stop-opacity="0"/>
+                        </radialGradient>
+                    </defs>
+                    <rect x="4" y="4" width="40" height="40" rx="11" fill="url(#ig-grad-1-exp-1)"/>
+                    <rect x="4" y="4" width="40" height="40" rx="11" fill="url(#ig-grad-2-exp-1)"/>
+                    <rect x="12.5" y="12.5" width="23" height="23" rx="6.5" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="24" cy="24" r="5.5" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="31.2" cy="16.8" r="1.7" fill="#ffffff"/>
+                </svg>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gradient-to-r from-amber-500/20 via-pink-500/20 to-purple-500/20 text-pink-300 border border-pink-500/30">Instagram</span>
+                        </div>
+                        <h2 class="text-lg sm:text-xl font-bold tracking-tight mb-0.5">Ilustración &amp; Libros</h2>
+                        <p class="text-sm font-semibold text-cyan-400 mb-2.5">@edudraw.art</p>
+                        <p class="muted-text text-sm leading-relaxed">Creación de ilustraciones en dibujo digital, procesos creativos y lectura de libros.</p>
+                    </div>
+                    <div class="relative pt-2">
+                        <a href="https://instagram.com/edudraw.art" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-cyan-500/25 w-full py-2.5 px-4 rounded-xl text-sm font-bold shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Abrir perfil</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="social-card surface-card hover:border-cyan-400/60  relative overflow-hidden rounded-3xl p-6 flex flex-col justify-between gap-5">
+                    <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-cyan-500/20 via-blue-500/10 to-transparent opacity-80"></div>
+                    <div class="relative">
+                        <div class="flex items-start justify-between gap-3 mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-black/20 flex items-center justify-center ring-1 ring-white/10 shadow-md">
+                                <svg class="w-7 h-7 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="ig-grad-1-exp-2" cx="19.38" cy="42.035" r="44.899" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#fd5"/>
+                            <stop offset="0.328" stop-color="#ff543f"/>
+                            <stop offset="0.348" stop-color="#fc5245"/>
+                            <stop offset="0.504" stop-color="#e64771"/>
+                            <stop offset="0.643" stop-color="#d53e91"/>
+                            <stop offset="0.761" stop-color="#cc39a4"/>
+                            <stop offset="0.841" stop-color="#c837ab"/>
+                        </radialGradient>
+                        <radialGradient id="ig-grad-2-exp-2" cx="11.786" cy="5.54" r="29.813" gradientTransform="matrix(1 0 0 .6663 0 1.849)" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#4168c9"/>
+                            <stop offset="0.999" stop-color="#4168c9" stop-opacity="0"/>
+                        </radialGradient>
+                    </defs>
+                    <rect x="4" y="4" width="40" height="40" rx="11" fill="url(#ig-grad-1-exp-2)"/>
+                    <rect x="4" y="4" width="40" height="40" rx="11" fill="url(#ig-grad-2-exp-2)"/>
+                    <rect x="12.5" y="12.5" width="23" height="23" rx="6.5" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="24" cy="24" r="5.5" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="31.2" cy="16.8" r="1.7" fill="#ffffff"/>
+                </svg>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gradient-to-r from-amber-500/20 via-pink-500/20 to-purple-500/20 text-pink-300 border border-pink-500/30">Instagram</span>
+                        </div>
+                        <h2 class="text-lg sm:text-xl font-bold tracking-tight mb-0.5">Tecnología &amp; Unboxing</h2>
+                        <p class="text-sm font-semibold text-cyan-400 mb-2.5">@edutechls</p>
+                        <p class="muted-text text-sm leading-relaxed">Tecnología, gadgets, reseñas honestas y unboxing de productos tecnológicos.</p>
+                    </div>
+                    <div class="relative pt-2">
+                        <a href="https://instagram.com/edutechls" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-cyan-500/25 w-full py-2.5 px-4 rounded-xl text-sm font-bold shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Abrir perfil</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="social-card surface-card hover:border-pink-400/60  relative overflow-hidden rounded-3xl p-6 flex flex-col justify-between gap-5">
+                    <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-pink-500/20 via-cyan-500/10 to-transparent opacity-80"></div>
+                    <div class="relative">
+                        <div class="flex items-start justify-between gap-3 mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-black/20 flex items-center justify-center ring-1 ring-white/10 shadow-md">
+                                <svg class="w-7 h-7 shrink-0" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                    <rect x="4" y="4" width="40" height="40" rx="11" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+                    <path d="M31.6 18.7c-2.2-.5-3.9-2.2-4.4-4.4-.1-.4-.2-.9-.2-1.3h-3.6v16.1c0 1.9-1.5 3.4-3.4 3.4-1.9 0-3.4-1.5-3.4-3.4s1.5-3.4 3.4-3.4c.4 0 .7.1 1.1.2v-3.7c-.4-.1-.7-.1-1.1-.1-3.9 0-7.1 3.2-7.1 7.1s3.2 7.1 7.1 7.1 7.1-3.2 7.1-7.1v-8.2c1.5 1.1 3.4 1.8 5.5 1.8v-3.6c-.1 0-.1-.2 0-.3z" fill="#25F4EE" transform="translate(-1.2 -1.2)"/>
+                    <path d="M31.6 18.7c-2.2-.5-3.9-2.2-4.4-4.4-.1-.4-.2-.9-.2-1.3h-3.6v16.1c0 1.9-1.5 3.4-3.4 3.4-1.9 0-3.4-1.5-3.4-3.4s1.5-3.4 3.4-3.4c.4 0 .7.1 1.1.2v-3.7c-.4-.1-.7-.1-1.1-.1-3.9 0-7.1 3.2-7.1 7.1s3.2 7.1 7.1 7.1 7.1-3.2 7.1-7.1v-8.2c1.5 1.1 3.4 1.8 5.5 1.8v-3.6c-.1 0-.1-.2 0-.3z" fill="#FE2C55" transform="translate(1.2 1.2)"/>
+                    <path d="M31.6 18.7c-2.2-.5-3.9-2.2-4.4-4.4-.1-.4-.2-.9-.2-1.3h-3.6v16.1c0 1.9-1.5 3.4-3.4 3.4-1.9 0-3.4-1.5-3.4-3.4s1.5-3.4 3.4-3.4c.4 0 .7.1 1.1.2v-3.7c-.4-.1-.7-.1-1.1-.1-3.9 0-7.1 3.2-7.1 7.1s3.2 7.1 7.1 7.1 7.1-3.2 7.1-7.1v-8.2c1.5 1.1 3.4 1.8 5.5 1.8v-3.6c-.1 0-.1-.2 0-.3z" fill="#ffffff"/>
+                </svg>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">TikTok</span>
+                        </div>
+                        <h2 class="text-lg sm:text-xl font-bold tracking-tight mb-0.5">TikTok Oficial</h2>
+                        <p class="text-sm font-semibold text-pink-400 mb-2.5">@luisedoaraya</p>
+                        <p class="muted-text text-sm leading-relaxed">Videos cortos con lo mejor de mi contenido de cocina, arte, libros y tecnología.</p>
+                    </div>
+                    <div class="relative pt-2">
+                        <a href="https://tiktok.com/@luisedoaraya" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-slate-900 via-zinc-900 to-slate-800 hover:from-pink-600 hover:to-cyan-600 text-white border border-white/15 shadow-pink-500/20 w-full py-2.5 px-4 rounded-xl text-sm font-bold shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Abrir perfil</span>
+                        </a>
+                    </div>
+                </article>
+    </section>
+</main>
+<footer class="w-full max-w-4xl mx-auto px-4 py-6 text-center">
+    <p class="muted-text text-xs">© 2026 Luis Edo. Araya</p>
+</footer>
+</body>
+</html>
